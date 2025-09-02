@@ -1,0 +1,105 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Amey Editing — Photo & Thumbnail Services</title>
+  <meta name="description" content="Amey Editing: Professional Image Editing and Thumbnail Making services." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root { --brand:#4f46e5; --brand-2:#22c55e; }
+    body { font-family: 'Poppins', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; }
+    .glass { backdrop-filter: blur(10px); background: rgba(255,255,255,0.6); }
+  </style>
+</head>
+<body class="min-h-screen bg-gradient-to-br from-indigo-50 via-white to-emerald-50 text-slate-800">
+  <!-- Header -->
+  <header class="sticky top-0 z-30 bg-white/70 backdrop-blur border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-2xl bg-indigo-600 grid place-items-center text-white font-bold">AE</div>
+        <div>
+          <h1 class="text-xl font-semibold leading-tight">Amey Editing</h1>
+          <p class="text-xs text-slate-500 -mt-1">Fast • Clean • Creative</p>
+        </div>
+      </div>
+      <a href="https://wa.me/918424057963" target="_blank" rel="noopener" class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-2xl bg-green-500 text-white font-medium shadow hover:shadow-md transition">WhatsApp Us</a>
+    </div>
+  </header>  <!-- Hero -->  <section class="max-w-6xl mx-auto px-4 pt-12 pb-8">
+    <div class="grid lg:grid-cols-2 gap-8 items-center">
+      <div>
+        <h2 class="text-3xl sm:text-5xl font-extrabold leading-tight">Make your visuals <span class="text-indigo-600">stand out</span>.</h2>
+        <p class="mt-4 text-slate-600">Choose a service below and message us on WhatsApp instantly. We handle professional image edits and eye‑catching YouTube thumbnails.</p>
+        <div class="mt-6 flex flex-wrap gap-3 text-sm text-slate-600">
+          <span class="px-3 py-1 rounded-full bg-white border">Fast Turnaround</span>
+          <span class="px-3 py-1 rounded-full bg-white border">Affordable Pricing</span>
+          <span class="px-3 py-1 rounded-full bg-white border">Revisions Included</span>
+        </div>
+      </div>
+      <div class="glass rounded-3xl p-6 shadow-xl border border-white/60">
+        <div class="grid sm:grid-cols-2 gap-4">
+          <!-- Image Editing Card -->
+          <a href="https://wa.me/918424057963?text=I%20need%20a%20photo%20editor%20can%20you%20do%20photo%20edit" target="_blank" rel="noopener" class="group block rounded-3xl border bg-white p-5 shadow hover:shadow-lg transition">
+            <div class="w-12 h-12 rounded-2xl bg-indigo-600/10 grid place-items-center mb-3">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 text-indigo-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M3 7a2 2 0 0 1 2-2h6m10 12a2 2 0 0 1-2 2h-6M21 7a2 2 0 0 0-2-2h-2.5l-1-1h-3l-1 1H9M3 17a2 2 0 0 0 2 2h2.5l1 1h3l1-1H15"/>
+                <path d="M8 14l3-3 2 2 3-3 3 3"/></svg>
+            </div>
+            <h3 class="text-lg font-semibold">Image Editing</h3>
+            <p class="mt-1 text-sm text-slate-600">Color correction, background removal, retouching & more.</p>
+            <div class="mt-4">
+              <span class="inline-flex items-center gap-2 px-4 py-2 rounded-2xl bg-indigo-600 text-white font-medium group-hover:translate-x-0.5 transition">Message on WhatsApp →</span>
+            </div>
+          </a><!-- Thumbnail Making Card -->
+      <a href="https://wa.me/918424057963?text=I%20need%20a%20thumbnail%20maker%20can%20you%20make%20thumbnail" target="_blank" rel="noopener" class="group block rounded-3xl border bg-white p-5 shadow hover:shadow-lg transition">
+        <div class="w-12 h-12 rounded-2xl bg-emerald-500/10 grid place-items-center mb-3">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 text-emerald-600" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <rect x="3" y="5" width="18" height="14" rx="2"/>
+            <path d="M7 13l2.5-2.5L12 13l2.5-2.5L17 13"/>
+          </svg>
+        </div>
+        <h3 class="text-lg font-semibold">Thumbnail Making</h3>
+        <p class="mt-1 text-sm text-slate-600">YouTube & social thumbnails that grab attention.</p>
+        <div class="mt-4">
+          <span class="inline-flex items-center gap-2 px-4 py-2 rounded-2xl bg-emerald-600 text-white font-medium group-hover:translate-x-0.5 transition">Message on WhatsApp →</span>
+        </div>
+      </a>
+    </div>
+    <p class="mt-4 text-xs text-slate-500">By clicking, WhatsApp will open with a pre‑typed message to <span class="font-medium">+91 84240 57963</span>.</p>
+  </div>
+</div>
+
+  </section>  <!-- Simple About/CTA -->  <section class="max-w-6xl mx-auto px-4 pb-16">
+    <div class="grid lg:grid-cols-3 gap-6">
+      <div class="rounded-3xl p-6 bg-white shadow border">
+        <h4 class="font-semibold">What we do</h4>
+        <p class="mt-2 text-sm text-slate-600">From portraits to product shots, we deliver clean edits and impactful thumbnails tailored to your brand.</p>
+      </div>
+      <div class="rounded-3xl p-6 bg-white shadow border">
+        <h4 class="font-semibold">How it works</h4>
+        <ol class="mt-2 text-sm text-slate-600 list-decimal list-inside space-y-1">
+          <li>Select a service above.</li>
+          <li>Message us on WhatsApp with your requirements.</li>
+          <li>Get edits, review, and finalize.</li>
+        </ol>
+      </div>
+      <div class="rounded-3xl p-6 bg-white shadow border">
+        <h4 class="font-semibold">Need something custom?</h4>
+        <p class="mt-2 text-sm text-slate-600">Tell us your idea on WhatsApp and we’ll craft a custom plan.</p>
+        <a href="https://wa.me/918424057963?text=Hi%2C%20I%27d%20like%20a%20custom%20editing%20request" target="_blank" rel="noopener" class="inline-flex mt-3 px-4 py-2 rounded-2xl bg-slate-900 text-white text-sm font-medium">Chat Now</a>
+      </div>
+    </div>
+  </section>  <!-- Footer -->  <footer class="border-t bg-white/70 backdrop-blur">
+    <div class="max-w-6xl mx-auto px-4 py-6 text-sm text-slate-600 flex flex-col sm:flex-row items-center justify-between gap-2">
+      <p>© <span id="year"></span> Amey Editing. All rights reserved.</p>
+      <div class="flex items-center gap-4">
+        <a class="hover:underline" href="mailto:contact@ameyediting.example">contact@ameyediting.example</a>
+        <a class="hover:underline" href="https://wa.me/918424057963" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+  </footer>  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script></body>
+</html>
